@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Aqil Nagiyev</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav> 
+        <img src="WhatsApp Image 2025-12-08 at 09.36.18_3cc44ab5.jpg" style="width: 50px;" height="50px" >
+        <a href="index.html" class="logo">Aqil Nagiyev</a>
+        <div class="menu-btn">☰</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="projects.html">Projects</a></li>
+        </ul>
+    </nav>
+
+    <section class="container">
+        <h1>My Projects</h1>
+        <p>Cybersecurity tools and research projects</p>
+        
+        <div class="filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="network">Network</button>
+            <button class="filter-btn" data-filter="tool">Tools</button>
+        </div>
+        
+        <div class="projects-grid">
+            <div class="card project" data-category="web">
+                <i class="fas fa-globe"></i>
+                <h3>Vulnerable Web App</h3>
+                <p>Practice platform with common vulnerabilities</p>
+                <div class="tags">
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                </div>
+            </div>
+            
+            <div class="card project" data-category="network">
+                <i class="fas fa-network-wired"></i>
+                <h3>Traffic Analyzer</h3>
+                <p>Python tool for network traffic analysis</p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Scapy</span>
+                </div>
+            </div>
+            
+            <div class="card project" data-category="tool">
+                <i class="fas fa-user-secret"></i>
+                <h3>Password Cracker</h3>
+                <p>Educational password cracking tool</p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Multithreading</span>
+                </div>
+            </div>
+            
+            <div class="card project" data-category="web">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Web Firewall</h3>
+                <p>Lightweight WAF implementation</p>
+                <div class="tags">
+                    <span>Node.js</span>
+                    <span>Express</span>
+                </div>
+            </div>
+            
+            <div class="card project" data-category="tool">
+                <i class="fas fa-bug"></i>
+                <h3>Vulnerability Scanner</h3>
+                <p>Automated web vulnerability scanner</p>
+                <div class="tags">
+                    <span>Bash</span>
+                    <span>Python</span>
+                </div>
+            </div>
+            
+            <div class="card project" data-category="network">
+                <i class="fas fa-server"></i>
+                <h3>SIEM Lab Setup</h3>
+                <p>Security monitoring lab with ELK stack</p>
+                <div class="tags">
+                    <span>ELK</span>
+                    <span>Docker</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Aqil Nagiyev</p>
+        <p>Email: aqil@student.asoiu.edu.az</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
